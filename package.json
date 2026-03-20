@@ -1,0 +1,16 @@
+{
+  "name": "kap-proxy",
+  "version": "1.0.0",
+  "description": "한국자산평가 채권수익률 프록시 서버",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
